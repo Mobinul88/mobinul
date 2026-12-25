@@ -1,6 +1,7 @@
 Detected_Time,Symbol,Detected_Gain_Pct,Detected_Price,Current_Price,Peak_Price,24h_Volume_USD,Pre_Pump_OI,Current_OI,OI_Surge_Pct,Pre_Funding_Rate,Current_Funding_Rate,Forensic_Reason,Outcome_Category,Hours_Sustained,Status,Funding_Rate_Pct,Open_Interest
-2026-12-25 14:58:12,CATI,41.48,0.05965,0.05965,0.06354,7249745.290957,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
-2026-12-25 14:58:12,KDA,17.65,0.006,0.006,0.0072,343775.052416,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
+2026-12-25 20:44:03,CATI,35.34,0.05721,0.05721,0.06574,16102379.236754,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
+2026-12-25 20:44:03,AT,19.4,0.0517,0.0517,0.0543,9209452.33889,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
+2026-12-25 20:44:03,KDA,17.65,0.006,0.006,0.0072,343775.052416,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-25 14:58:12,USARB,15.99,6.53,6.53,6.64,653569.4152,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-25 06:39:18,SUPER,27.57,0.1115,0.1115,0.1269,3597383.5191,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-25 06:39:18,FRAX,18.42,0.3652,0.3652,0.3801,2707431.62654,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
@@ -103,7 +104,6 @@ Detected_Time,Symbol,Detected_Gain_Pct,Detected_Price,Current_Price,Peak_Price,2
 2026-12-12 11:54:55,LAZIO,19.76,0.297,0.297,0.32,1305932.62041,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-12 11:54:55,GIGGLE,18.97,19.32,19.32,21.38,11612705.40899,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-12 11:54:55,TFUEL,17.05,0.00666,0.00666,0.00799,1566835.92688,0.0,0.0,0.0,0.0,0.0,📊 Momentum Trend,Analyzing...,1.0,ACTIVE_TRACKING,,
-2026-12-11 22:13:23,AT,264.2,0.1526,0.1526,0.1693,47519359.04161,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-11 22:13:23,PREDICT,222.21,0.9344,0.9344,0.96,52608917.9624,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-11 22:13:23,MINIMAXB,31.01,31.56,31.56,32.26,1768187.221,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
 2026-12-11 04:33:25,WOO,45.9,0.01405,0.01405,0.01565,6394617.887684,0.0,0.0,0.0,0.0,0.0,⚠️ Spot/Whale Manipulated,Analyzing...,1.0,ACTIVE_TRACKING,,
